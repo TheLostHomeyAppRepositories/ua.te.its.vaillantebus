@@ -48,5 +48,10 @@
     "en": "Fixes the app going silent until restarted (GitHub #1): if the adapter did not answer a bus request, the app waited forever. Every request now has a hard time limit, and a watchdog reconnects to the adapter when a poll hangs.",
     "ru": "Исправлено «замирание» приложения до перезапуска (GitHub #1): если адаптер не отвечал на запрос шины, приложение ждало бесконечно. Теперь у каждого запроса жёсткий лимит времени, а сторож переподключается к адаптеру, если опрос завис.",
     "uk": "Виправлено «завмирання» застосунку до перезапуску (GitHub #1): якщо адаптер не відповідав на запит шини, застосунок чекав нескінченно. Тепер кожен запит має жорсткий ліміт часу, а сторож перепідключається до адаптера, якщо опитування зависло."
+  },
+  "0.4.8": {
+    "en": "When the eBUS adapter drops off the network (Wi-Fi loss, reboot, new IP) the app no longer gets stuck retrying every reading: it pauses for 5–60 s, marks the boiler unavailable with a clear reason and reconnects as soon as the adapter is back. Pairing now shows what the device at address 08 answered when identification fails (GitHub #2).",
+    "ru": "Когда адаптер eBUS пропадает из сети (Wi-Fi, перезагрузка, новый IP), приложение больше не «зависает», повторяя каждое чтение: делает паузу 5–60 с, помечает котёл недоступным с понятной причиной и переподключается, как только адаптер вернётся. При ошибке идентификации добавление показывает, что ответило устройство по адресу 08 (GitHub #2).",
+    "uk": "Коли адаптер eBUS зникає з мережі (Wi-Fi, перезавантаження, нова IP-адреса), застосунок більше не «зависає», повторюючи кожне читання: робить паузу 5–60 с, позначає котел недоступним із зрозумілою причиною і перепідключається, щойно адаптер повернеться. Якщо ідентифікація не вдалась, додавання показує, що відповів пристрій за адресою 08 (GitHub #2)."
   }
 }
