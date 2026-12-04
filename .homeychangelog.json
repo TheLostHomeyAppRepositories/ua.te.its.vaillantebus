@@ -58,5 +58,10 @@
     "en": "Pairing: when the boiler answers the identification request with too few bytes, the app now tries to read the flow temperature and continues if that works; otherwise the error also shows the result of that read.",
     "ru": "Подключение: если котёл отвечает на запрос идентификации слишком коротко, приложение пробует прочитать температуру подачи и продолжает, если это удалось; иначе ошибка показывает и результат этого чтения.",
     "uk": "Підключення: якщо котел відповідає на запит ідентифікації надто коротко, додаток пробує прочитати температуру подачі й продовжує, якщо це вдалося; інакше помилка показує й результат цього читання."
+  },
+  "0.4.10": {
+    "en": "Fix for eBUS adapters in enhanced mode on busy buses (e.g. with a system controller): the first request after connecting could be aborted by the adapter reset, and every later request then answered with the previous arbitration result, so the app read other devices' frames. The app now waits for the adapter reset and reconnects if an arbitration is left open. A failed identification shows the full bus trace.",
+    "ru": "Исправление для eBUS-адаптеров в режиме enhanced на загруженной шине (например, с системным регулятором): первый запрос после подключения мог прерываться сбросом адаптера, после чего каждый следующий запрос получал результат предыдущего арбитража, и приложение читало чужие кадры. Теперь приложение ждёт сброса адаптера и переподключается, если арбитраж остался незавершённым. Неудачная идентификация показывает полную трассу шины.",
+    "uk": "Виправлення для eBUS-адаптерів у режимі enhanced на завантаженій шині (наприклад, із системним регулятором): перший запит після підключення міг перериватися скиданням адаптера, після чого кожен наступний запит отримував результат попереднього арбітражу, і додаток читав чужі кадри. Тепер додаток чекає скидання адаптера й перепідключається, якщо арбітраж лишився незавершеним. Невдала ідентифікація показує повну трасу шини."
   }
 }
