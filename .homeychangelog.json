@@ -53,5 +53,10 @@
     "en": "When the eBUS adapter drops off the network (Wi-Fi loss, reboot, new IP) the app no longer gets stuck retrying every reading: it pauses for 5–60 s, marks the boiler unavailable with a clear reason and reconnects as soon as the adapter is back. Pairing now shows what the device at address 08 answered when identification fails (GitHub #2).",
     "ru": "Когда адаптер eBUS пропадает из сети (Wi-Fi, перезагрузка, новый IP), приложение больше не «зависает», повторяя каждое чтение: делает паузу 5–60 с, помечает котёл недоступным с понятной причиной и переподключается, как только адаптер вернётся. При ошибке идентификации добавление показывает, что ответило устройство по адресу 08 (GitHub #2).",
     "uk": "Коли адаптер eBUS зникає з мережі (Wi-Fi, перезавантаження, нова IP-адреса), застосунок більше не «зависає», повторюючи кожне читання: робить паузу 5–60 с, позначає котел недоступним із зрозумілою причиною і перепідключається, щойно адаптер повернеться. Якщо ідентифікація не вдалась, додавання показує, що відповів пристрій за адресою 08 (GitHub #2)."
+  },
+  "0.4.9": {
+    "en": "Pairing: when the boiler answers the identification request with too few bytes, the app now tries to read the flow temperature and continues if that works; otherwise the error also shows the result of that read.",
+    "ru": "Подключение: если котёл отвечает на запрос идентификации слишком коротко, приложение пробует прочитать температуру подачи и продолжает, если это удалось; иначе ошибка показывает и результат этого чтения.",
+    "uk": "Підключення: якщо котел відповідає на запит ідентифікації надто коротко, додаток пробує прочитати температуру подачі й продовжує, якщо це вдалося; інакше помилка показує й результат цього читання."
   }
 }
